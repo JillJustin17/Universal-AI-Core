@@ -1,0 +1,11 @@
+class UniversalAI:
+    def __init__(self, name="Universal AI Core"):
+        self.name = name
+        self.version = "0.1"
+
+    def respond(self, prompt):
+        return f"[{self.name}] Processing request: {prompt}"
+
+if __name__ == "__main__":
+    ai = UniversalAI()
+    print(ai.respond("Hello AI"))
